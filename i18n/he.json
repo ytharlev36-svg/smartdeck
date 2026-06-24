@@ -1,0 +1,48 @@
+{
+  "app": {
+    "name": "SmartDeck"
+  },
+  "home": {
+    "title": "SmartDeck",
+    "subtitle": "משחקי קלפים חברתיים",
+    "createRoom": "צור חדר",
+    "joinRoom": "הצטרף לחדר",
+    "localPlay": "משחק מקומי"
+  },
+  "lobby": {
+    "waitingTitle": "ממתין לשחקנים...",
+    "roomCode": "קוד חדר",
+    "enterCode": "הזן קוד חדר",
+    "join": "הצטרף",
+    "connecting": "מתחבר...",
+    "connected": "מחובר!",
+    "startGame": "התחל משחק",
+    "back": "חזור"
+  },
+  "games": {
+    "war": {
+      "name": "מלחמה",
+      "flipCard": "הפוך קלף",
+      "yourCards": "הקלפים שלך",
+      "opponentCards": "קלפי היריב",
+      "round": "סיבוב",
+      "war": "מלחמה!",
+      "youWin": "ניצחת!",
+      "youLose": "הפסדת!",
+      "draw": "תיקו!",
+      "roundWinner": "ניצח בסיבוב",
+      "gameOver": "המשחק נגמר!",
+      "winner": "המנצח",
+      "newGame": "משחק חדש",
+      "cardsLeft": "קלפים נותרו"
+    }
+  },
+  "common": {
+    "back": "חזור",
+    "cancel": "ביטול",
+    "ok": "אישור",
+    "error": "שגיאה",
+    "player1": "שחקן 1",
+    "player2": "שחקן 2"
+  }
+}

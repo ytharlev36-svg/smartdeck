@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "SmartDeck",
+    "slug": "smartdeck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "smartdeck",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-asset"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "SmartDeck uses Bluetooth to connect with nearby players.",
+        "NSBluetoothPeripheralUsageDescription": "SmartDeck uses Bluetooth to connect with nearby players."
+      }
+    },
+    "android": {
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_ADVERTISE",
+        "ACCESS_FINE_LOCATION"
+      ]
+    }
+  }
+}

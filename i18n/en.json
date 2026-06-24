@@ -1,0 +1,48 @@
+{
+  "app": {
+    "name": "SmartDeck"
+  },
+  "home": {
+    "title": "SmartDeck",
+    "subtitle": "Social Card Games",
+    "createRoom": "Create Room",
+    "joinRoom": "Join Room",
+    "localPlay": "Local Play"
+  },
+  "lobby": {
+    "waitingTitle": "Waiting for players...",
+    "roomCode": "Room Code",
+    "enterCode": "Enter room code",
+    "join": "Join",
+    "connecting": "Connecting...",
+    "connected": "Connected!",
+    "startGame": "Start Game",
+    "back": "Back"
+  },
+  "games": {
+    "war": {
+      "name": "War",
+      "flipCard": "Flip Card",
+      "yourCards": "Your Cards",
+      "opponentCards": "Opponent Cards",
+      "round": "Round",
+      "war": "WAR!",
+      "youWin": "You Win!",
+      "youLose": "You Lose!",
+      "draw": "Draw!",
+      "roundWinner": "won the round",
+      "gameOver": "Game Over!",
+      "winner": "Winner",
+      "newGame": "New Game",
+      "cardsLeft": "cards left"
+    }
+  },
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "ok": "OK",
+    "error": "Error",
+    "player1": "Player 1",
+    "player2": "Player 2"
+  }
+}
